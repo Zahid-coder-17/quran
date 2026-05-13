@@ -1,0 +1,7 @@
+datasets
+sentence-transformers
+pandas
+faiss-cpu
+fastapi
+uvicorn
+torch --index-url https://download.pytorch.org/whl/cpu

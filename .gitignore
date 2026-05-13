@@ -1,0 +1,30 @@
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# ML Artifacts (Large generated files)
+quran_index.faiss
+quran_metadata.json
+semantic_evaluation_results.json
+quran.json
+
+# Dataset Cache
+.cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
